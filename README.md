@@ -22,7 +22,6 @@
 - 🏆 Winner of **Smart India Hackathon 2025**
 - 🧠 Solved **300+ problems on LeetCode**
 - ⚡ Interested in **AI, Full Stack Development, System Design**
-- 📈 Regular participant in **Codeforces contests**
 
 ---
 
