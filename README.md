@@ -139,11 +139,7 @@ React 19 • Next.js 15 • Supabase • Prisma • Tailwind
 
 ---
 
-# 🧠 Competitive Programming
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/luckyy_23?theme=dark&font=Karma)
-
----
 
 # 🌐 Connect With Me
 
@@ -153,8 +149,7 @@ https://portfolio-lucky-project.vercel.app/
 LinkedIn  
 https://www.linkedin.com/in/lucky-gupta-94b231300/
 
-LeetCode  
-https://leetcode.com/u/luckyy_23/
+
 
 Codeforces  
 https://codeforces.com/profile/luckygupta1523
