@@ -119,7 +119,7 @@
 
 # 🚀 Featured Projects
 
-## 🇮🇳 BharatVerse – AI Powered Heritage & Culture Platform
+## 🛕 BharatVerse – AI Powered Heritage & Culture Platform
 
 🔗 **Live Demo:** https://bharatverse-topaz.vercel.app  
 
@@ -143,8 +143,7 @@ BharatVerse is an AI-powered digital platform built to explore Indian heritage, 
 
 ## 🧠 Full Stack ADHD Assessment Platform
 
-🔗 **Live Demo:** Add your project link here  
-🔗 **GitHub Repo:** Add your GitHub repo link here  
+🔗 **Live Demo:** https://adhd-detection-psi.vercel.app/
 
 A full-stack AI-powered ADHD assessment platform that uses machine learning and deep learning models to assist in ADHD risk assessment through intelligent analysis and report generation.
 
@@ -248,30 +247,6 @@ Welth is an AI-driven finance management platform that helps users track transac
 - Design Thinking – IIT Madras, NPTEL
 
 ---
-
-# 💻 Competitive Programming Profiles
-
-<p align="center">
-  <a href="https://leetcode.com/">
-    <img src="https://img.shields.io/badge/LeetCode-300%2B%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-  <a href="https://codeforces.com/profile/luckygupta1523">
-    <img src="https://img.shields.io/badge/Codeforces-Rating%20860-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
-  </a>
-</p>
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=lucky15426&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucky15426&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-
 
 # 📈 Contribution Graph
 
