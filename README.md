@@ -119,6 +119,29 @@
 
 # 🚀 Featured Projects
 
+## 👻 GhostCustomer AI – AI-Powered Website Conversion & Customer Simulation Platform
+
+🔗 **Live Demo:** https://www.ghostcustomer.in/
+
+GhostCustomer AI is an AI-powered SaaS platform that simulates hundreds of customer personas to analyze websites before real users visit them. It identifies conversion leaks, customer objections, UX issues, churn risks, and generates executive reports with actionable recommendations. :contentReference[oaicite:0]{index=0}
+
+### ✨ Features
+
+- Simulates 12–500 AI customer personas across different buyer types
+- AI-powered website analysis using Groq, Gemini, and Firecrawl
+- Detects conversion leaks, customer objections, and churn risks
+- Live "War Room" dashboard for real-time customer simulation
+- Visual UI Roast with Gemini Vision for usability analysis
+- Competitor Battle Arena for side-by-side website comparison
+- Pricing Time Machine to predict pricing changes on conversions
+- AI-generated executive reports with prioritized recommendations
+- Auto-Fix engine that generates improved website copy
+- Built with production-ready architecture and fallback AI pipeline
+
+### 🧰 Tech Stack
+
+`Next.js 15` `React 19` `TypeScript` `Tailwind CSS` `Supabase` `PostgreSQL` `Groq` `Google Gemini` `Firecrawl` `Framer Motion` `Recharts` `Vercel`
+
 ## 🛕 BharatVerse – AI Powered Heritage & Culture Platform
 
 🔗 **Live Demo:** https://bharatverse-topaz.vercel.app  
