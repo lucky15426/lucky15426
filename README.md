@@ -123,7 +123,7 @@
 
 🔗 **Live Demo:** https://www.ghostcustomer.in/
 
-GhostCustomer AI is an AI-powered SaaS platform that simulates hundreds of customer personas to analyze websites before real users visit them. It identifies conversion leaks, customer objections, UX issues, churn risks, and generates executive reports with actionable recommendations. :contentReference[oaicite:0]{index=0}
+GhostCustomer AI is an AI-powered SaaS platform that simulates hundreds of customer personas to analyze websites before real users visit them. It identifies conversion leaks, customer objections, UX issues, churn risks, and generates executive reports with actionable recommendations.
 
 ### ✨ Features
 
